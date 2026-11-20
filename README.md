@@ -51,6 +51,10 @@ Version control	Git and GitHub
 Hosting	Vercel
 Project Structure
 portfolio/
+
+
+
+
 ├── public/
 │   ├── images/              Project screenshots and profile photo
 │   └── resume.pdf           Downloadable resume
@@ -88,6 +92,10 @@ portfolio/
 Getting Started
 Prerequisites
 Node.js 18 or later
+
+
+
+
 npm, yarn or pnpm
 Git
 Installation
