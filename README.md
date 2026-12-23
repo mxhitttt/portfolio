@@ -63,4 +63,42 @@ A modern analytics dashboard for tracking development activity, including commit
 
 ## Getting Started
 
-Clone the
+Clone the repository:
+
+```bash
+git clone https://github.com/mxhitttt/mohit-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd mohit-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in your browser.
+
+## Contact
+
+- **Portfolio:** https://mohitttt.site.je
+- **Email:** mxhitttt.09@gmail.com
+- **GitHub:** https://github.com/mxhitttt
+- **LinkedIn:** https://www.linkedin.com/in/mohit-sharma-06b905437/
+
+---
+
+**Mohit**  
+Frontend Developer | React | Next.js | TypeScript | Tailwind CSS
+
+Building responsive, accessible, and modern web experiences.
